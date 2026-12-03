@@ -13,7 +13,7 @@ Use the current [event reference](./events), asset controls and compiler diagnos
 | Screen | 240 x 160 pixels. Event coordinate tiles are 16 pixels. |
 | Hardware sprites | 128 OAM entries, shared by actors, composed frames, UI and dialogue. |
 | Background layers | Up to four numbered layers; permitted formats and combinations depend on the scene. |
-| Palette banks | Indexed graphics and 16-color palette banks must fit the target assets and VRAM budgets. |
+| Palette banks | Indexed backgrounds share a 256-entry palette budget (up to 255 visible colors when one entry is transparent). Direct bitmap scenes such as Logo and Point Click do not use indexed background palettes; their pixels still use the GBA's 15-bit color range. |
 | Sound effects | Four simultaneous playback channels; higher priority numbers take precedence between effects. |
 | Text | 255 UTF-8 bytes after variable expansion. `${...}` metadata is excluded; the resulting value counts. |
 | Save storage | Eight shared 4 KiB slots for full game or variable snapshots. Saving replaces a slot. |

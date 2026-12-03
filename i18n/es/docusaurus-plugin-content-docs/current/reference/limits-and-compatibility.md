@@ -13,7 +13,7 @@ Consulta la [referencia de eventos](./events), los controles de assets y los err
 | Pantalla | 240 x 160 píxeles; los tiles de coordenadas de eventos miden 16 píxeles. |
 | Sprites | 128 entradas compartidas entre actores, composiciones, UI y diálogos. |
 | Fondos | Hasta cuatro layers, sujetos a los formatos de la escena. |
-| Paletas | Gráficos indexados y bancos de 16 colores deben caber en los recursos del GBA. |
+| Paletas | Los fondos indexados comparten 256 entradas de paleta (hasta 255 colores visibles cuando una entrada es transparente). Las escenas Logo y Point Click en bitmap directo no usan paletas indexadas de fondo; sus píxeles siguen limitados a los colores de 15 bits de GBA. |
 | Sonidos | Cuatro efectos simultáneos; un número mayor indica prioridad mayor entre efectos. |
 | Texto | 255 bytes UTF-8 después de expandir variables; `${...}` no cuenta, su valor sí. |
 | Guardado | Ocho slots compartidos de 4 KiB; guardar reemplaza el slot. |
