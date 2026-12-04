@@ -1,23 +1,30 @@
 {
-  "homepage.platforms.title": {"message": "Crie na sua plataforma"},
-  "homepage.feature.sceneLayers.title": {
-    "message": "Camadas de cena"
+  "homepage.downloadItch": {"message": "Baixar no itch.io"},
+  "homepage.showcase.layers.title": {
+    "message": "Crie com camadas de cena"
   },
-  "homepage.feature.sceneLayers.body": {
-    "message": "Monte cenas com várias camadas de fundo e mude sua aparência durante o jogo."
+  "homepage.showcase.layers.body": {
+    "message": "Combine fundos e troque camadas ou paletas durante o jogo."
   },
-  "homepage.feature.musicEditor.title": {
-    "message": "Editor de Música"
+  "homepage.showcase.layers.alt": {
+    "message": "Composição da cena Title e suas quatro abas de camadas de fundo no GBA Studio"
   },
-  "homepage.feature.musicEditor.body": {
-    "message": "Edite e ouça músicas nos formatos MOD, XM, S3M e IT dentro do editor."
+  "homepage.showcase.music.title": {
+    "message": "Edite músicas em tracker"
   },
-  "homepage.feature.webExport.title": {
-    "message": "Exportação Web"
+  "homepage.showcase.music.body": {
+    "message": "Edite e ouça módulos MOD, XM, S3M e IT com piano roll, canais e arranjo."
   },
-  "homepage.feature.webExport.body": {
-    "message": "Exporte um ZIP com a ROM de GBA e o player de navegador para hospedagem estática."
+  "homepage.showcase.sfx.title": {
+    "message": "Crie efeitos sonoros"
   },
+  "homepage.showcase.sfx.body": {
+    "message": "Modele a onda, ouça o resultado e exporte o WAV pelo Gerador de SFX."
+  },
+  "homepage.showcase.sfx.alt": {
+    "message": "Gerador de SFX com onda, espectro e controles de síntese"
+  },
+"homepage.platforms.title": {"message": "Crie na sua plataforma"},
   "homepage.platforms": {
     "message": "Os builds do GBA Studio 0.6.0 são para Windows (x64 e x86), Linux (x64) e macOS (Intel x64)."
   },

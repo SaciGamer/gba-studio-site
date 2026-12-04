@@ -55,9 +55,9 @@ function HomepageHeader() {
             <div className={styles.buttons}>
               <Link
                 className="button button--secondary button--lg"
-                to="https://github.com/SaciGamer/gba-studio/releases"
+                to="https://sacigamer.itch.io/gba-studio"
               >
-                <Translate id="homepage.releases">View releases and downloads</Translate>
+                <Translate id="homepage.downloadItch">Download on Itch.io</Translate>
               </Link>
             </div>
           </div>
@@ -118,7 +118,6 @@ export default function Home(): ReactNode {
       <HomepageHeader />
       <HomepageSocial />
       <main>
-        <HomepageEditorShowcase />
         <section className="container">
           <div className={styles.platformBanner}>
             <h2><Translate id="homepage.platforms.title">Create on your platform</Translate></h2>
@@ -128,6 +127,7 @@ export default function Home(): ReactNode {
             </Link>
           </div>
         </section>
+        <HomepageEditorShowcase />
         <HomepageFeatures />
       </main>
     </Layout>

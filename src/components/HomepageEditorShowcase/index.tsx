@@ -15,28 +15,28 @@ type EditorCard = {
 
 const editorCards: EditorCard[] = [
   {
-    title: <Translate id="homepage.editor.gameWorld.title">Build scenes in Game World</Translate>,
-    description: <Translate id="homepage.editor.gameWorld.description">Arrange scenes, actors and triggers on a visual canvas, with navigation and resource estimates close at hand.</Translate>,
-    image: '/img/screenshots/gba-studio/game-world-overview.png',
-    alt: {id: 'homepage.editor.gameWorld.alt', message: 'Game World editor with scene navigation, canvas, minimap and ROM estimate'},
+    title: <Translate id="homepage.showcase.layers.title">Build with scene layers</Translate>,
+    description: <Translate id="homepage.showcase.layers.body">Compose scenes with multiple backgrounds and change layers or palettes during gameplay.</Translate>,
+    image: '/img/screenshots/gba-studio/scene-background-layers.png',
+    alt: {id: 'homepage.showcase.layers.alt', message: 'Title scene composition and its four background layer tabs in GBA Studio'},
     linkText: <Translate id="homepage.editor.readGuide">Explore this editor</Translate>,
-    to: '/docs/getting-started/editor-tour',
+    to: '/docs/guides/scenes-and-layers',
   },
   {
-    title: <Translate id="homepage.editor.music.title">Compose in the Music editor</Translate>,
-    description: <Translate id="homepage.editor.music.description">Inspect tracker modules and shape patterns with a piano roll, channel controls and song arrangement.</Translate>,
+    title: <Translate id="homepage.showcase.music.title">Edit tracker music</Translate>,
+    description: <Translate id="homepage.showcase.music.body">Edit and preview MOD, XM, S3M and IT modules using the piano roll, channels and song arrangement.</Translate>,
     image: '/img/screenshots/gba-studio/music-editor-workspace.png',
     alt: {id: 'homepage.editor.music.alt', message: 'Music editor with piano roll, channels, instruments and song arrangement'},
     linkText: <Translate id="homepage.editor.readGuide">Explore this editor</Translate>,
     to: '/docs/guides/music-editor',
   },
   {
-    title: <Translate id="homepage.editor.autotiles.title">Configure autotiles in Settings</Translate>,
-    description: <Translate id="homepage.editor.autotiles.description">Set up reusable terrain tiles once, then paint connected edges and corners in your scenes.</Translate>,
-    image: '/img/screenshots/gba-studio/settings-workspace.png',
-    alt: {id: 'homepage.editor.autotiles.alt', message: 'Settings page showing the Autotiles editor and terrain tile configuration'},
+    title: <Translate id="homepage.showcase.sfx.title">Create sound effects</Translate>,
+    description: <Translate id="homepage.showcase.sfx.body">Shape a waveform, preview the result and export a WAV from the SFX Generator.</Translate>,
+    image: '/img/screenshots/gba-studio/sfx-editor.png',
+    alt: {id: 'homepage.showcase.sfx.alt', message: 'SFX Generator with waveform, spectrum and synthesis controls'},
     linkText: <Translate id="homepage.editor.readGuide">Explore this editor</Translate>,
-    to: '/docs/guides/tiles-and-auto-tiles',
+    to: '/docs/guides/sound-effects',
   },
 ];
 
