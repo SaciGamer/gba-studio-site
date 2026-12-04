@@ -144,3 +144,12 @@
     transition: none;
   }
 }
+.platformBanner {
+  margin-block: 1.5rem;
+  min-height: 15rem;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border-radius: 0.75rem;
+  color: #fff;
+  background: linear-gradient(90deg, rgba(14, 13, 25, 0.98), rgba(14, 13, 25, 0.78)),
+    #141321 url('/img/screenshots/gba-studio/game-world-overview.png') center 38% / cover no-repeat;
+}

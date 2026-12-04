@@ -6,49 +6,27 @@ import Translate from '@docusaurus/Translate';
 
 type FeatureItem = {
   title: ReactNode;
-  Svg: React.ComponentType<React.ComponentProps<'svg'>>;
   description: ReactNode;
 };
 
 const FeatureList: FeatureItem[] = [
   {
-    title: <Translate id="homepage.main.featureItem.easyToUse.title">🎮 Easy to Use</Translate>,
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
-    description: (
-      <Translate id="homepage.main.featureItem.easyToUse">
-        GBA Studio was designed from the ground up to be simple to install and get 
-        your games up and running quickly, without hassle.
-      </Translate>
-    ),
+    title: <Translate id="homepage.feature.sceneLayers.title">Scene layers</Translate>,
+    description: <Translate id="homepage.feature.sceneLayers.body">Compose scenes with multiple background layers and change their appearance during gameplay.</Translate>,
   },
   {
-    title: <Translate id="homepage.main.featureItem.focusOnWhatMatters.title">🎯 Focus on What Matters</Translate>,
-    Svg: require('@site/static/img/gba-logo.svg').default,
-    description: (
-      <Translate id="homepage.main.featureItem.focusOnWhatMatters">
-        With GBA Studio you can focus on the creative side — developing your ideas and 
-        building your worlds. Let the environment handle repetitive tasks and organization. 
-      </Translate>
-    ),
+    title: <Translate id="homepage.feature.musicEditor.title">Music Editor</Translate>,
+    description: <Translate id="homepage.feature.musicEditor.body">Edit and preview tracker music in MOD, XM, S3M and IT formats inside the editor.</Translate>,
   },
   {
-    title: <Translate id="homepage.main.featureItem.poweredModernTechnologies.title">⚛️ Powered by Modern Technologies</Translate>,
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
-    description: (
-      <Translate id="homepage.main.featureItem.poweredModernTechnologies">
-        GBA Studio leverages current and flexible tools, allowing you to extend or customize 
-        the editor layout. You can expand features while keeping the same consistent interface.
-      </Translate>
-    ),
+    title: <Translate id="homepage.feature.webExport.title">Web export</Translate>,
+    description: <Translate id="homepage.feature.webExport.body">Export a web ZIP with a playable GBA ROM and its browser player for static hosting.</Translate>,
   },
 ];
 
-function Feature({title, Svg, description}: FeatureItem) {
+function Feature({title, description}: FeatureItem) {
   return (
     <div className={clsx('col col--4')}>
-      {/* <div className="text--center">
-        <Svg className={styles.featureSvg} role="img" />
-      </div> */}
       <div className="text--center padding-horiz--md">
         <Heading as="h3">{title}</Heading>
         <p>{description}</p>

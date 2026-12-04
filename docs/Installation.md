@@ -1,25 +1,27 @@
 ---
 sidebar_position: 2
 title: Installation
-description: Install GBA Studio and prepare the Windows toolchain.
+description: Install GBA Studio and prepare the GBA toolchain.
 ---
 
 # Installation
 
+GBA Studio 0.6.0 builds target Windows x64 and x86, Linux x64, and macOS Intel x64. See [GitHub Releases](https://github.com/SaciGamer/gba-studio/releases) for published downloads.
+
 ## Requirements
 
-GBA Studio is a Windows desktop application. A usable installation needs:
+A usable installation needs:
 
-- a Windows account that can read and write the project directory;
+- permission to read and write the project directory;
 - the GBA Studio release package;
 - the compiler, Makefile and Butano tools included or configured by that release;
 - the integrated EmulatorJS/mGBA preview; an external [mGBA](https://mgba.io/) installation is optional for independent ROM testing.
 
-The current repository package version is `0.5.0`; a packaged release may use a different version. The exact compiler/toolchain versions are release-dependent. Keep the versions shipped with the release together instead of mixing binaries from another project. Node/Yarn dependencies are maintainer requirements, not prerequisites for a packaged end-user installation.
+The current repository package version is `0.6.0`; a packaged release may use a different version. The exact compiler/toolchain versions are release-dependent. Keep the versions shipped with the release together instead of mixing binaries from another project. Node/Yarn dependencies are maintainer requirements, not prerequisites for a packaged end-user installation.
 
 ## First launch
 
-1. Extract or install GBA Studio in a folder that is not protected by Windows application permissions.
+1. Extract or install GBA Studio using the package for your operating system.
 2. Launch the executable.
 3. Create a project or open an existing `.gbaproj` project.
 4. Confirm that the project folder is writable.

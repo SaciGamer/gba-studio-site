@@ -1,5 +1,30 @@
 {
-  "homepage.main.description": {
+  "homepage.platforms.title": {"message": "Crea en tu plataforma"},
+  "homepage.feature.sceneLayers.title": {
+    "message": "Capas de escena"
+  },
+  "homepage.feature.sceneLayers.body": {
+    "message": "Compón escenas con varias capas de fondo y cambia su aspecto durante el juego."
+  },
+  "homepage.feature.musicEditor.title": {
+    "message": "Editor de música"
+  },
+  "homepage.feature.musicEditor.body": {
+    "message": "Edita y escucha música en formatos MOD, XM, S3M e IT dentro del editor."
+  },
+  "homepage.feature.webExport.title": {
+    "message": "Exportación web"
+  },
+  "homepage.feature.webExport.body": {
+    "message": "Exporta un ZIP con la ROM de GBA y su reproductor de navegador para alojamiento estático."
+  },
+  "homepage.platforms": {
+    "message": "Las compilaciones de GBA Studio 0.6.0 son para Windows (x64 y x86), Linux (x64) y macOS (Intel x64)."
+  },
+  "homepage.releases": {
+    "message": "Ver versiones y descargas"
+  },
+"homepage.main.description": {
     "message": "Un {gameCreator} retro {quick} y {easy} de usar, con sistema {dragDrop} para tu videoconsola portátil favorita."
   },
   "homepage.main.description.quick": {

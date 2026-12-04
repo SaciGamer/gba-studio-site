@@ -52,15 +52,12 @@ function HomepageHeader() {
                 {'A {quick} and {easy} to use {dragDrop} retro {gameCreator} for your favourite handheld video game system.'}
               </Translate>
             </p>
-            <p className={styles.availability}>Available on Windows.
-              {/* , Mac and Linux.*/}
-            </p> 
             <div className={styles.buttons}>
               <Link
                 className="button button--secondary button--lg"
-                to="https://sacigamer.itch.io/gba-studio"
+                to="https://github.com/SaciGamer/gba-studio/releases"
               >
-                Download on Itch.io
+                <Translate id="homepage.releases">View releases and downloads</Translate>
               </Link>
             </div>
           </div>
@@ -122,6 +119,15 @@ export default function Home(): ReactNode {
       <HomepageSocial />
       <main>
         <HomepageEditorShowcase />
+        <section className="container">
+          <div className={styles.platformBanner}>
+            <h2><Translate id="homepage.platforms.title">Create on your platform</Translate></h2>
+            <p><Translate id="homepage.platforms">GBA Studio 0.6.0 builds target Windows (x64 and x86), Linux (x64), and macOS (Intel x64).</Translate></p>
+            <Link className="button button--secondary" to="https://github.com/SaciGamer/gba-studio/releases">
+              <Translate id="homepage.releases">View releases and downloads</Translate>
+            </Link>
+          </div>
+        </section>
         <HomepageFeatures />
       </main>
     </Layout>
